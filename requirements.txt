@@ -1,0 +1,9 @@
+Flask
+matplotlib
+numpy
+Pillow
+python-barcode
+python-dateutil
+pywin32; platform_system == "Windows"
+reportlab
+requests
